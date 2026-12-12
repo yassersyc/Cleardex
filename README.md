@@ -27,25 +27,22 @@ Agencies, accountants, and independent consultants lose hours chasing W-9s, bank
 
 ## Product Tour
 
-### Landing & Pricing
-
-| Hero & Workflow | Free vs Pro Pricing & Legal Footer |
-| :---: | :---: |
-| ![Landing](docs/screenshots/01-landing.png) | ![Pricing and Legal](docs/screenshots/02-pricing-and-legal.png) |
+### Landing Page
+![Landing](docs/screenshots/01-landing.png)
 
 ### Owner Dashboard & Checklist Review
 
 Live workspace showing server-enforced Free plan quotas (`2 / 2` non-archived portals, `3.3 MB / 100 MB` private storage), progress tracking, signed preview downloads, Approve/Reject actions, and Pro ZIP gating:
 
-![Owner Dashboard](docs/screenshots/03-dashboard.png)
+![Owner Dashboard](docs/screenshots/02-dashboard.png)
 
-![Portal Review](docs/screenshots/04-portal-review.png)
+![Portal Review](docs/screenshots/03-portal-review.png)
 
 ### Client Magic-Link Portal (`/p/[access_token]`)
 
 Unauthenticated client experience strictly scoped to a single portal token, surfacing global & per-item red rejection banners, validated drag-and-drop uploads, and debounced auto-saving text fields:
 
-![Client Portal](docs/screenshots/05-client-portal.png)
+![Client Portal](docs/screenshots/04-client-portal.png)
 
 ---
 
